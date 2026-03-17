@@ -71,7 +71,7 @@ export function Hero() {
               <span className="text-primary text-lg">☎</span> (780) 760-8060
             </div>
             <div className="flex items-center gap-2">
-              <span className="text-primary text-lg">🕐</span> Mon–Sat 10–9
+              <span className="text-primary text-lg">🕐</span> Mon–Sat 10–9 &nbsp;|&nbsp; Sun 11–6
             </div>
           </div>
         </motion.div>
