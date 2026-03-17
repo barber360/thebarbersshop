@@ -9,6 +9,21 @@ declare global {
   }
 }
 
+const photos = [
+  { src: "images/shop-1.jpg", alt: "Hot towel treatment in progress" },
+  { src: "images/shop-2.jpg", alt: "Barber at work" },
+  { src: "images/shop-3.jpg", alt: "Straight razor beard line-up" },
+  { src: "images/shop-4.jpg", alt: "Long beard haircut" },
+  { src: "images/shop-5.jpg", alt: "Kids cut by Asala" },
+  { src: "images/shop-6.jpg", alt: "Precision neck taper close-up" },
+];
+
+const videos = [
+  { src: "videos/shop-video-1.mp4" },
+  { src: "videos/shop-video-2.mp4" },
+  { src: "videos/shop-video-3.mp4" },
+];
+
 export function Gallery() {
   useEffect(() => {
     if (window.instgrm) {
@@ -25,6 +40,8 @@ export function Gallery() {
   return (
     <section id="gallery" className="py-24 bg-card border-t border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        {/* Header */}
         <div className="text-center mb-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -50,34 +67,89 @@ export function Gallery() {
           </motion.div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
-          {INSTAGRAM_POSTS.map((url, index) => (
+        {/* Photo Grid */}
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-3 lg:gap-4 mb-4">
+          {photos.map((photo, index) => (
             <motion.div
-              key={url}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              key={photo.src}
+              initial={{ opacity: 0, scale: 0.97 }}
+              whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="w-full max-w-[400px]"
+              transition={{ duration: 0.5, delay: index * 0.08 }}
+              className="relative aspect-square overflow-hidden border border-border group"
             >
-              <blockquote
-                className="instagram-media"
-                data-instgrm-permalink={url}
-                data-instgrm-version="14"
-                style={{
-                  background: "#FFF",
-                  border: 0,
-                  margin: 0,
-                  padding: 0,
-                  width: "100%",
-                  minWidth: "326px",
-                }}
+              <img
+                src={`${import.meta.env.BASE_URL}${photo.src}`}
+                alt={photo.alt}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 group-hover:brightness-75"
               />
             </motion.div>
           ))}
         </div>
 
-        <div className="mt-16 text-center">
+        {/* Video Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 lg:gap-4 mb-16">
+          {videos.map((video, index) => (
+            <motion.div
+              key={video.src}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: index * 0.1 }}
+              className="relative aspect-[9/16] overflow-hidden border border-border bg-black"
+            >
+              <video
+                src={`${import.meta.env.BASE_URL}${video.src}`}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+              />
+            </motion.div>
+          ))}
+        </div>
+
+        {/* Instagram Reels */}
+        {INSTAGRAM_POSTS.length > 0 && (
+          <>
+            <div className="text-center mb-10">
+              <p className="text-muted-foreground uppercase tracking-widest text-sm font-bold flex items-center justify-center gap-2">
+                <Instagram className="w-4 h-4 text-primary" />
+                Latest from Instagram
+              </p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center mb-16">
+              {INSTAGRAM_POSTS.map((url, index) => (
+                <motion.div
+                  key={url}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                  className="w-full max-w-[400px]"
+                >
+                  <blockquote
+                    className="instagram-media"
+                    data-instgrm-permalink={url}
+                    data-instgrm-version="14"
+                    style={{
+                      background: "#FFF",
+                      border: 0,
+                      margin: 0,
+                      padding: 0,
+                      width: "100%",
+                      minWidth: "326px",
+                    }}
+                  />
+                </motion.div>
+              ))}
+            </div>
+          </>
+        )}
+
+        {/* CTA */}
+        <div className="text-center">
           <a
             href={INSTAGRAM_URL}
             target="_blank"
@@ -88,6 +160,7 @@ export function Gallery() {
             View More on Instagram
           </a>
         </div>
+
       </div>
     </section>
   );
