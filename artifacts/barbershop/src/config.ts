@@ -1,4 +1,8 @@
 export const BOOKING_URL = "https://booking.barber-os.com/landing?companyId=163";
+
+export const INSTAGRAM_POSTS = [
+  "https://www.instagram.com/reel/DV6UIcwDk-E/",
+];
 export const INSTAGRAM_URL = "https://www.instagram.com/thebarbersshopwem/";
 export const INSTAGRAM_HANDLE = "@thebarbersshopwem";
 export const PHONE = "(780) 760-8060";

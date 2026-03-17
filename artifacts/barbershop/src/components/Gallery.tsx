@@ -1,21 +1,31 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
-import { Scissors, Instagram } from "lucide-react";
-import { INSTAGRAM_URL } from "@/config";
+import { Instagram } from "lucide-react";
+import { INSTAGRAM_URL, INSTAGRAM_POSTS } from "@/config";
 
-const galleryImages = [
-  "gallery-1.png",
-  "gallery-2.png",
-  "gallery-3.png",
-  "gallery-4.png",
-  "gallery-5.png",
-  "gallery-6.png"
-];
+declare global {
+  interface Window {
+    instgrm?: { Embeds: { process: () => void } };
+  }
+}
 
 export function Gallery() {
+  useEffect(() => {
+    if (window.instgrm) {
+      window.instgrm.Embeds.process();
+    } else {
+      const script = document.createElement("script");
+      script.src = "https://www.instagram.com/embed.js";
+      script.async = true;
+      script.onload = () => window.instgrm?.Embeds.process();
+      document.body.appendChild(script);
+    }
+  }, []);
+
   return (
     <section id="gallery" className="py-24 bg-card border-t border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16 flex flex-col items-center">
+        <div className="text-center mb-16">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -26,30 +36,43 @@ export function Gallery() {
               Our <span className="text-primary">Work</span>
             </h2>
             <div className="h-1 w-24 bg-muted-foreground mx-auto mb-6"></div>
-            <p className="text-muted-foreground max-w-2xl mx-auto font-light text-lg mb-8">
-              Follow us <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">@thebarbersshopwem</a>
+            <p className="text-muted-foreground max-w-2xl mx-auto font-light text-lg mb-2">
+              Fresh cuts, straight from the chair.
             </p>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline font-bold tracking-widest uppercase text-sm"
+            >
+              @thebarbersshopwem
+            </a>
           </motion.div>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 lg:gap-6">
-          {galleryImages.map((img, index) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center">
+          {INSTAGRAM_POSTS.map((url, index) => (
             <motion.div
-              key={img}
-              initial={{ opacity: 0, scale: 0.95 }}
-              whileInView={{ opacity: 1, scale: 1 }}
+              key={url}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="relative aspect-square group overflow-hidden border border-border"
+              className="w-full max-w-[400px]"
             >
-              <img
-                src={`${import.meta.env.BASE_URL}images/${img}`}
-                alt={`Barbershop Gallery ${index + 1}`}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 group-hover:brightness-50"
+              <blockquote
+                className="instagram-media"
+                data-instgrm-permalink={url}
+                data-instgrm-version="14"
+                style={{
+                  background: "#FFF",
+                  border: 0,
+                  margin: 0,
+                  padding: 0,
+                  width: "100%",
+                  minWidth: "326px",
+                }}
               />
-              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <Scissors className="w-12 h-12 text-primary drop-shadow-lg" />
-              </div>
             </motion.div>
           ))}
         </div>
@@ -62,7 +85,7 @@ export function Gallery() {
             className="inline-flex items-center gap-3 px-8 py-4 bg-transparent border border-foreground text-foreground font-bold tracking-widest uppercase transition-all duration-300 hover:border-primary hover:text-primary"
           >
             <Instagram className="w-5 h-5" />
-            View on Instagram
+            View More on Instagram
           </a>
         </div>
       </div>
