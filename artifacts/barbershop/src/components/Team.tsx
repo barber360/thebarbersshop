@@ -35,6 +35,7 @@ export function Team() {
                   src={`${import.meta.env.BASE_URL}images/${member.image}`}
                   alt={member.name}
                   className="w-full h-full object-cover filter grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                  style={member.objectPosition ? { objectPosition: member.objectPosition } : undefined}
                 />
                 <div className="absolute bottom-6 left-6 z-20">
                   <h3 className="text-3xl font-display font-bold text-white mb-1 uppercase">{member.name}</h3>
