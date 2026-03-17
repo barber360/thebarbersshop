@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Scissors } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { BOOKING_URL } from "@/config";
 
@@ -33,10 +33,13 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <div className="flex-shrink-0 flex items-center gap-3">
-            <Scissors className="h-6 w-6 text-primary" />
-            <a href="#" className="font-display text-2xl tracking-widest text-foreground font-bold uppercase">
-              The Barbers <span className="text-primary">Shop</span>
+          <div className="flex-shrink-0">
+            <a href="#">
+              <img
+                src={`${import.meta.env.BASE_URL}images/logo.png`}
+                alt="The Barbers Shop"
+                className="h-14 w-auto object-contain"
+              />
             </a>
           </div>
 
@@ -84,6 +87,13 @@ export function Navbar() {
             exit={{ opacity: 0, height: 0 }}
             className="md:hidden fixed inset-0 top-20 bg-background z-40 overflow-hidden flex flex-col justify-start pt-10"
           >
+            <div className="px-6 flex justify-center mb-4">
+              <img
+                src={`${import.meta.env.BASE_URL}images/logo.png`}
+                alt="The Barbers Shop"
+                className="h-24 w-auto object-contain"
+              />
+            </div>
             <div className="px-6 space-y-6">
               {navLinks.map((link, i) => (
                 <motion.a
