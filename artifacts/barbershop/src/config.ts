@@ -77,12 +77,12 @@ export const SERVICES = {
 };
 
 export const TEAM = [
-  { name: "Abdul Ameer", role: "Master Barber", specialty: "Fades & Precision Cuts", image: "barber-toni.png" },
-  { name: "Mustafa Armoush", role: "Master Barber", specialty: "Classic Cuts & Styling", image: "barber-leo.png" },
-  { name: "Kareem Bahah", role: "Master Barber", specialty: "Beard Sculpting", image: "barber-alaa.png" },
-  { name: "Ash Tobal", role: "Senior Barber", specialty: "Skin Fades & Design", image: "barber-toni.png" },
-  { name: "Ray Jihad", role: "Senior Barber", specialty: "Color & Treatments", image: "barber-leo.png" },
-  { name: "Asala Fahed", role: "Barber", specialty: "Styling & Treatments", image: "barber-alaa.png" },
+  { name: "Abdul Ameer", role: "Master Barber", specialty: "Fades & Precision Cuts", image: "shop-2.jpg" },
+  { name: "Mustafa Armoush", role: "Master Barber", specialty: "Classic Cuts & Styling", image: "shop-1.jpg" },
+  { name: "Kareem Bahah", role: "Master Barber", specialty: "Beard Sculpting", image: "shop-3.jpg" },
+  { name: "Ash Tobal", role: "Senior Barber", specialty: "Skin Fades & Design", image: "shop-4.jpg" },
+  { name: "Ray Jihad", role: "Senior Barber", specialty: "Color & Treatments", image: "shop-6.jpg" },
+  { name: "Asala Fahed", role: "Barber", specialty: "Styling & Treatments", image: "shop-5.jpg" },
 ];
 
 export const TESTIMONIALS = [

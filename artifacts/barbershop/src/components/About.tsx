@@ -42,7 +42,7 @@ export function About() {
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 py-8 border-t border-border">
               <div>
-                <h4 className="text-4xl font-display text-primary font-bold mb-2">10+</h4>
+                <h4 className="text-4xl font-display text-primary font-bold mb-2">25+</h4>
                 <p className="text-xs tracking-widest text-muted-foreground uppercase font-bold">Years Experience</p>
               </div>
               <div>
