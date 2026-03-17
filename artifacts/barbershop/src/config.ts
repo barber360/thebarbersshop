@@ -86,25 +86,3 @@ export const TEAM = [
   { name: "Asala Fahed", role: "Master Barber/Stylist", specialty: "Styling & Treatments", image: "avatar-barber-female.svg" },
 ];
 
-export const TESTIMONIALS = [
-  {
-    text: "Best barbers in Edmonton. Always delivers — the skin fade is flawless every time.",
-    author: "Ahmed K.",
-    rating: 5,
-  },
-  {
-    text: "Been coming here for 3 years. Consistent, clean, professional every time.",
-    author: "Marcus D.",
-    rating: 5,
-  },
-  {
-    text: "West Edmonton Mall's hidden gem. The straight razor shave changed my life.",
-    author: "Jason L.",
-    rating: 5,
-  },
-  {
-    text: "Great with kids too — patient, kind, and the cut was perfect. We'll be back.",
-    author: "Sara T.",
-    rating: 5,
-  },
-];

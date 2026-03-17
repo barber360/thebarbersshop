@@ -40,14 +40,10 @@ export function About() {
               Consistency, precision, and a premium customer experience are at the core of everything we do. Whether you need a flawless skin fade, a razor-sharp beard lineup, or a relaxing hot towel shave, our master barbers deliver excellence every single time.
             </p>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 py-8 border-t border-border">
+            <div className="grid grid-cols-2 gap-6 py-8 border-t border-border">
               <div>
                 <h4 className="text-4xl font-display text-primary font-bold mb-2">25+</h4>
                 <p className="text-xs tracking-widest text-muted-foreground uppercase font-bold">Years Experience</p>
-              </div>
-              <div>
-                <h4 className="text-4xl font-display text-primary font-bold mb-2">5.0 ★</h4>
-                <p className="text-xs tracking-widest text-muted-foreground uppercase font-bold">Google Rating</p>
               </div>
               <div>
                 <h4 className="text-4xl font-display text-primary font-bold mb-2">WEM</h4>
