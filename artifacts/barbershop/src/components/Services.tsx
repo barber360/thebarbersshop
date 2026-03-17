@@ -9,10 +9,11 @@ export function Services() {
 
   const categories: { key: Category; label: string }[] = [
     { key: "haircuts", label: "Haircuts" },
-    { key: "beard", label: "Beard" },
-    { key: "kids", label: "Kids" },
-    { key: "shaving", label: "Shaving" },
-    { key: "addons", label: "Add-ons" },
+    { key: "beard", label: "Beard & Shaving" },
+    { key: "packages", label: "Packages" },
+    { key: "kidsAndSeniors", label: "Kids & Seniors" },
+    { key: "color", label: "Color" },
+    { key: "facialAndWaxing", label: "Facial & Waxing" },
   ];
 
   return (
