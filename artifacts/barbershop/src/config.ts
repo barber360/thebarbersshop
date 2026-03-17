@@ -77,7 +77,7 @@ export const SERVICES = {
 };
 
 export const TEAM = [
-  { name: "El-Khal", role: "Owner & Master Barber", specialty: "The Craft Behind It All", image: "shop-2.jpg" },
+  { name: "El-Khal", role: "Owner & Master Barber", specialty: "The Craft Behind It All", image: "elkhal.jpg", objectPosition: "left center" },
   { name: "Kareem", role: "Master Barber", specialty: "Fades & Precision Cuts", image: "shop-1.jpg" },
   { name: "Ray Jihad", role: "Master Barber", specialty: "Beard Sculpting", image: "shop-3.jpg" },
   { name: "Ash Tobal", role: "Master Barber", specialty: "Skin Fades & Design", image: "shop-4.jpg" },
