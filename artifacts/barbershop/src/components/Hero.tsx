@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import { Phone } from "lucide-react";
-
-const VIDEO_URL = "https://thebarbersshop.ca/wp-content/uploads/2022/04/The-Barber-Shop-Web-Slider-Video.mp4";
+import { HERO_VIDEO, BOOKING_URL } from "@/config";
 
 export function Hero() {
   return (
@@ -15,11 +14,11 @@ export function Hero() {
           playsInline
           className="w-full h-full object-cover object-center"
         >
-          <source src={VIDEO_URL} type="video/mp4" />
+          <source src={HERO_VIDEO} type="video/mp4" />
         </video>
-        {/* Dark overlay matching original site's dark aesthetic */}
-        <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/75 to-background/40"></div>
-        <div className="absolute inset-0 bg-background/30"></div>
+        {/* Dark cinematic overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/70 to-transparent"></div>
+        <div className="absolute inset-0 bg-background/20"></div>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-20">
@@ -31,38 +30,52 @@ export function Hero() {
         >
           <div className="flex items-center gap-4 mb-6">
             <span className="h-[1px] w-12 bg-primary"></span>
-            <span className="text-accent font-bold tracking-[0.2em] uppercase text-sm font-sans">
-              West Edmonton Mall
+            <span className="text-muted-foreground font-bold tracking-[0.2em] uppercase text-sm font-sans">
+              West Edmonton Mall &middot; Edmonton, AB
             </span>
           </div>
 
-          <h1 className="text-5xl md:text-7xl font-display text-foreground leading-tight mb-6 font-bold">
-            Professional{" "}
-            <span className="text-primary">Cuts.</span>
-            <br />
-            Classic{" "}
-            <span className="text-primary">Style.</span>
+          <h1 className="text-5xl md:text-7xl font-display text-white leading-tight mb-6 font-bold">
+            Precision Cuts.<br />
+            Master Craftsmanship.
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-lg leading-relaxed font-light font-sans">
-            Experience premium grooming in the heart of Edmonton. Where
-            traditional barbering meets modern sophistication.
+          <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-lg leading-relaxed font-light font-sans">
+            Edmonton's Premier Barbershop — fades, beard trims, hot shaves, and classic cuts done right.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4">
+          <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <a
-              href="tel:7807608060"
-              className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-primary text-primary-foreground font-bold tracking-[0.15em] uppercase transition-all duration-300 hover:bg-primary/80 font-sans border border-primary"
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-primary text-primary-foreground font-bold tracking-[0.15em] uppercase transition-all duration-300 hover:bg-primary/90 font-sans"
             >
               <Phone className="w-5 h-5" />
-              Book Appointment
+              Book Now
             </a>
             <a
               href="#services"
-              className="inline-flex items-center justify-center px-8 py-4 border border-foreground/40 text-foreground font-bold tracking-[0.15em] uppercase transition-all duration-300 hover:border-primary hover:text-primary font-sans"
+              className="inline-flex items-center justify-center px-8 py-4 border border-white/40 text-white font-bold tracking-[0.15em] uppercase transition-all duration-300 hover:border-white hover:bg-white/5 font-sans"
             >
               View Services
             </a>
+          </div>
+
+          {/* Trust Bar */}
+          <div className="flex flex-wrap items-center gap-x-8 gap-y-4 text-sm font-sans text-gray-300 font-medium">
+            <div className="flex items-center gap-2">
+              <span className="text-yellow-500 text-lg">⭐</span> 5.0 Rating
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-primary text-lg">📍</span> West Edmonton Mall
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-primary text-lg">☎</span> (780) 760-8060
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-primary text-lg">🕐</span> Mon–Sat 10–9
+            </div>
           </div>
         </motion.div>
       </div>
@@ -74,10 +87,10 @@ export function Hero() {
         transition={{ delay: 1, duration: 1 }}
         className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
       >
-        <span className="text-xs tracking-widest text-muted-foreground uppercase font-sans">
+        <span className="text-xs tracking-widest text-white/50 uppercase font-sans">
           Scroll
         </span>
-        <div className="w-[1px] h-12 bg-border relative overflow-hidden">
+        <div className="w-[1px] h-12 bg-white/20 relative overflow-hidden">
           <motion.div
             animate={{ top: ["-100%", "100%"] }}
             transition={{ repeat: Infinity, duration: 1.5, ease: "linear" }}

@@ -1,13 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>The Barber's Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>The Barbers Shop | West Edmonton Mall Barbershop | Fades, Beard Trims & Hot Shaves</title>
+    <meta name="description" content="Edmonton's premier barbershop in West Edmonton Mall. Expert fades, beard trims, hot shaves & classic cuts. Book online today.">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Open Graph tags -->
+    <meta property="og:title" content="The Barbers Shop | West Edmonton Mall" />
+    <meta property="og:description" content="Edmonton's premier barbershop in West Edmonton Mall. Expert fades, beard trims, hot shaves & classic cuts." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/hero-bg.png" />
+
+    <!-- Schema.org for Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Barbershop",
+      "name": "The Barbers Shop",
+      "image": "https://thebarbersshop.ca/wp-content/uploads/2022/04/The-Barber-Shop-Web-Slider-Video.mp4",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "8882 170 St NW Unit 1064",
+        "addressLocality": "Edmonton",
+        "addressRegion": "AB",
+        "postalCode": "T5T 4J2",
+        "addressCountry": "CA"
+      },
+      "telephone": "+17807608060",
+      "url": "https://thebarbersshop.ca/",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "10:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday"],
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
