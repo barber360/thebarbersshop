@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Scissors } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { BOOKING_URL } from "@/config";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -16,8 +17,8 @@ export function Navbar() {
 
   const navLinks = [
     { name: "Services", href: "#services" },
-    { name: "About Us", href: "#about" },
     { name: "Team", href: "#team" },
+    { name: "Gallery", href: "#gallery" },
     { name: "Contact", href: "#contact" },
   ];
 
@@ -32,10 +33,10 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <div className="flex-shrink-0 flex items-center gap-2">
+          <div className="flex-shrink-0 flex items-center gap-3">
             <Scissors className="h-6 w-6 text-primary" />
-            <a href="#" className="font-display text-xl tracking-widest text-foreground font-bold uppercase">
-              The Barber's <span className="text-primary">Shop</span>
+            <a href="#" className="font-display text-2xl tracking-widest text-foreground font-bold uppercase">
+              The Barbers <span className="text-primary">Shop</span>
             </a>
           </div>
 
@@ -46,15 +47,17 @@ export function Navbar() {
                 <a
                   key={link.name}
                   href={link.href}
-                  className="text-sm font-medium tracking-wider text-muted-foreground hover:text-primary transition-colors duration-200"
+                  className="text-sm font-bold tracking-widest uppercase text-muted-foreground hover:text-primary transition-colors duration-200"
                 >
                   {link.name}
                 </a>
               ))}
             </div>
             <a
-              href="tel:7807608060"
-              className="px-6 py-2 border border-primary text-primary hover:bg-primary hover:text-primary-foreground font-semibold tracking-wider text-sm transition-all duration-300 uppercase"
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-6 py-3 bg-primary text-primary-foreground font-bold tracking-widest text-sm transition-all duration-300 uppercase hover:bg-primary/90"
             >
               Book Now
             </a>
@@ -66,39 +69,47 @@ export function Navbar() {
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="text-foreground hover:text-primary transition-colors"
             >
-              {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+              {mobileMenuOpen ? <X className="h-8 w-8" /> : <Menu className="h-8 w-8" />}
             </button>
           </div>
         </div>
       </div>
 
-      {/* Mobile Menu */}
+      {/* Mobile Menu Overlay */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
             initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: "auto" }}
+            animate={{ opacity: 1, height: "100vh" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-card border-b border-border"
+            className="md:hidden fixed inset-0 top-20 bg-background z-40 overflow-hidden flex flex-col justify-start pt-10"
           >
-            <div className="px-4 pt-2 pb-6 space-y-1">
-              {navLinks.map((link) => (
-                <a
+            <div className="px-6 space-y-6">
+              {navLinks.map((link, i) => (
+                <motion.a
                   key={link.name}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="block px-3 py-4 text-base font-medium tracking-wider text-foreground hover:text-primary border-b border-border/50 uppercase font-display"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: i * 0.1 }}
+                  className="block text-2xl font-bold tracking-widest text-foreground hover:text-primary border-b border-border/50 pb-4 uppercase font-display"
                 >
                   {link.name}
-                </a>
+                </motion.a>
               ))}
-              <a
-                href="tel:7807608060"
+              <motion.a
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: navLinks.length * 0.1 }}
+                href={BOOKING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setMobileMenuOpen(false)}
-                className="block mt-6 text-center px-4 py-3 bg-primary text-primary-foreground font-bold tracking-widest uppercase transition-colors"
+                className="block mt-10 text-center px-6 py-4 bg-primary text-primary-foreground font-bold tracking-widest uppercase transition-colors text-lg"
               >
                 Book Now
-              </a>
+              </motion.a>
             </div>
           </motion.div>
         )}

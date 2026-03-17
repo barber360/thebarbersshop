@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 export function About() {
   return (
-    <section id="about" className="py-24 bg-background overflow-hidden">
+    <section id="about" className="py-24 bg-card overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           
@@ -13,11 +13,11 @@ export function About() {
             transition={{ duration: 0.8 }}
           >
             <div className="relative">
-              <div className="absolute inset-0 border-2 border-primary -translate-x-4 translate-y-4"></div>
+              <div className="absolute inset-0 border border-primary translate-x-6 translate-y-6"></div>
               <img 
                 src={`${import.meta.env.BASE_URL}images/about-tools.png`} 
                 alt="Premium Barber Tools" 
-                className="relative z-10 w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                className="relative z-10 w-full h-[600px] object-cover filter contrast-125 saturate-110"
               />
             </div>
           </motion.div>
@@ -28,24 +28,30 @@ export function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <h2 className="text-4xl md:text-5xl font-display text-foreground mb-6">
-              The <span className="text-primary italic">Heritage</span> of Barbering
+            <h2 className="text-4xl md:text-5xl font-display font-bold text-foreground mb-6 uppercase">
+              Crafted for the <span className="text-primary">Modern Gentleman</span>
             </h2>
-            <p className="text-muted-foreground mb-6 font-light leading-relaxed text-lg">
-              Located conveniently in West Edmonton Mall, The Barber's Shop has been a cornerstone of classic men's grooming. We believe that a haircut is more than just a service—it's an experience.
+            <div className="h-1 w-24 bg-muted-foreground mb-8"></div>
+            
+            <p className="text-gray-300 mb-6 font-light leading-relaxed text-lg">
+              Located conveniently in West Edmonton Mall, The Barbers Shop has been the premier destination for men's grooming. We don't just cut hair; we master the craft of traditional barbering and modern styling to give you unmatched confidence.
             </p>
-            <p className="text-muted-foreground mb-8 font-light leading-relaxed text-lg">
-              Our team of master barbers combines time-honored techniques with modern trends to deliver unparalleled results. Whether you're looking for a sharp skin fade, a classic gentleman's cut, or a traditional straight razor shave, we ensure you leave looking and feeling your absolute best.
+            <p className="text-gray-300 mb-10 font-light leading-relaxed text-lg">
+              Consistency, precision, and a premium customer experience are at the core of everything we do. Whether you need a flawless skin fade, a razor-sharp beard lineup, or a relaxing hot towel shave, our master barbers deliver excellence every single time.
             </p>
             
-            <div className="grid grid-cols-2 gap-8 py-8 border-t border-border">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 py-8 border-t border-border">
               <div>
-                <h4 className="text-3xl font-display text-primary mb-2">10+</h4>
-                <p className="text-sm tracking-widest text-muted-foreground uppercase">Years Experience</p>
+                <h4 className="text-4xl font-display text-primary font-bold mb-2">10+</h4>
+                <p className="text-xs tracking-widest text-muted-foreground uppercase font-bold">Years Experience</p>
               </div>
               <div>
-                <h4 className="text-3xl font-display text-primary mb-2">5.0</h4>
-                <p className="text-sm tracking-widest text-muted-foreground uppercase">Customer Rating</p>
+                <h4 className="text-4xl font-display text-primary font-bold mb-2">5.0 ★</h4>
+                <p className="text-xs tracking-widest text-muted-foreground uppercase font-bold">Google Rating</p>
+              </div>
+              <div>
+                <h4 className="text-4xl font-display text-primary font-bold mb-2">WEM</h4>
+                <p className="text-xs tracking-widest text-muted-foreground uppercase font-bold">West Edmonton Mall</p>
               </div>
             </div>
           </motion.div>
