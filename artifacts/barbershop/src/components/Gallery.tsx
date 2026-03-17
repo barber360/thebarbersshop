@@ -16,12 +16,20 @@ const photos = [
   { src: "images/shop-4.jpg", alt: "Long beard haircut" },
   { src: "images/shop-5.jpg", alt: "Kids cut by Asala" },
   { src: "images/shop-6.jpg", alt: "Precision neck taper close-up" },
+  { src: "images/shop-7.jpg", alt: "Classic slick back cut" },
+  { src: "images/shop-8.jpg", alt: "Epic long beard trim" },
+  { src: "images/shop-9.jpg", alt: "Kids before and after cut" },
 ];
 
 const videos = [
   { src: "videos/shop-video-1.mp4" },
   { src: "videos/shop-video-2.mp4" },
   { src: "videos/shop-video-3.mp4" },
+  { src: "videos/shop-video-4.mp4" },
+  { src: "videos/shop-video-5.mp4" },
+  { src: "videos/shop-video-6.mp4" },
+  { src: "videos/shop-video-7.mp4" },
+  { src: "videos/shop-video-8.mp4" },
 ];
 
 export function Gallery() {
