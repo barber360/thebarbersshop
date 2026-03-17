@@ -65,9 +65,6 @@ export function Hero() {
           {/* Trust Bar */}
           <div className="flex flex-wrap items-center gap-x-8 gap-y-4 text-sm font-sans text-gray-300 font-medium">
             <div className="flex items-center gap-2">
-              <span className="text-yellow-500 text-lg">⭐</span> 5.0 Rating
-            </div>
-            <div className="flex items-center gap-2">
               <span className="text-primary text-lg">📍</span> West Edmonton Mall
             </div>
             <div className="flex items-center gap-2">
