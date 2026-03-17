@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "The Barber's Shop"
+version = "1.0.0"
+id = "artifacts/barbershop"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 19483
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/barbershop run dev"
+
+[services.env]
+PORT = "19483"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/barbershop", "run", "build"]
+publicDir = "artifacts/barbershop/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

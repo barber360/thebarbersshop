@@ -1,0 +1,25 @@
+packages:
+  "framer-motion": "For premium, smooth scroll animations and page transitions"
+  "clsx": "For conditional class name joining"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/barbershop/public/images/hero-bg.png"
+    description: "Dark, moody luxury barbershop interior with warm lighting, vintage leather chairs, and rich wood tones. Cinematic lighting, photorealistic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/barbershop/public/images/about-tools.png"
+    description: "Close up of premium barber tools (straight razor, shears, comb) resting on a dark leather surface. Moody, dramatic lighting, warm gold accents."
+    aspect_ratio: "4:3"
+  - path: "artifacts/barbershop/public/images/barber-toni.png"
+    description: "Portrait of a stylish male barber looking professional, dark background, cinematic lighting, editorial style."
+    aspect_ratio: "3:4"
+  - path: "artifacts/barbershop/public/images/barber-leo.png"
+    description: "Portrait of a stylish male hairstylist with tattoos, arms crossed, dark background, cinematic lighting, editorial style."
+    aspect_ratio: "3:4"
+  - path: "artifacts/barbershop/public/images/barber-alaa.png"
+    description: "Portrait of a confident male barber holding scissors, dark background, cinematic lighting, editorial style."
+    aspect_ratio: "3:4"
+
+notes:
+  - "Single-page application layout with scroll sections."
+  - "No backend required; all data is static and provided in the prompt."
