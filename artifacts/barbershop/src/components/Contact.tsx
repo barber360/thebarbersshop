@@ -73,7 +73,7 @@ export function Contact() {
                       <span className="font-bold text-foreground">Mon - Sat:</span> <span>10:00 AM - 9:00 PM</span>
                     </li>
                     <li className="flex justify-between pt-1">
-                      <span className="font-bold text-foreground">Sunday:</span> <span>10:00 AM - 6:00 PM</span>
+                      <span className="font-bold text-foreground">Sunday:</span> <span>11:00 AM - 6:00 PM</span>
                     </li>
                   </ul>
                 </div>

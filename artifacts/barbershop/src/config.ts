@@ -10,7 +10,7 @@ export const PHONE = "(780) 760-8060";
 export const ADDRESS = "West Edmonton Mall, 8882 170 St NW Unit 1064, Edmonton, AB T5T 4J2";
 export const HOURS = {
   weekdays: "Mon–Sat: 10 AM – 9 PM",
-  sunday: "Sun: 10 AM – 6 PM",
+  sunday: "Sun: 11 AM – 6 PM",
 };
 export const HERO_VIDEO = "https://thebarbersshop.ca/wp-content/uploads/2022/04/The-Barber-Shop-Web-Slider-Video.mp4";
 
