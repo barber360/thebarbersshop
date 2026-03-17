@@ -36,7 +36,7 @@ export function Reviews() {
           </p>
 
           <a
-            href="https://www.google.com/search?q=The+Barbers+Shop+WEM+West+Edmonton+Mall#lrd=,1"
+            href="https://www.google.com/search?q=The+Barbers+Shop+Reviews#lrd=0x53a02147aae04281:0xe81b29897559b2d2,3,,,,"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 px-10 py-5 bg-primary text-primary-foreground font-bold tracking-widest uppercase text-sm transition-all duration-300 hover:bg-primary/90"
