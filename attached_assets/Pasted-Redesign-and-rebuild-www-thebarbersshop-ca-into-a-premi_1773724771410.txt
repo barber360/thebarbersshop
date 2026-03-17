@@ -1,0 +1,285 @@
+Redesign and rebuild www.thebarbersshop.ca into a premium, modern, cinematic barbershop website for The Barbers Shop at West Edmonton Mall.
+
+IMPORTANT:
+Keep a full-screen video hero on the homepage, but replace the current background video with one or more stronger videos sourced from the Instagram page @thebarbersshopwem.
+Also pull strong images from the Instagram page and use them throughout the website, especially in the gallery section and other visual sections where appropriate.
+
+MAIN GOAL:
+Turn the current website into something attractive, high-end, mobile-friendly, and functional, with clear booking, cleaner services/pricing, strong local branding, and a booking flow connected to my existing booking link.
+
+CORE BUSINESS INFO:
+Business name: The Barbers Shop
+Instagram: @thebarbersshopwem
+Phone: (780) 760-8060
+Location: West Edmonton Mall, 8882 170 St NW Unit 1064, Edmonton, AB T5T 4J2
+Hours:
+- Monday to Saturday: 10 AM – 9 PM
+- Sunday: 10 AM – 6 PM
+
+BOOKING LINK:
+Use this booking link everywhere booking is needed:
+https://booking.barber-os.com/landing?companyId=163
+
+DESIGN DIRECTION:
+Create a premium, masculine, cinematic, luxury barbershop aesthetic.
+The website should feel:
+- modern
+- bold
+- clean
+- expensive
+- trustworthy
+- conversion-focused
+
+Use:
+- black / charcoal / white / subtle gold accents
+- elegant modern typography
+- full-width cinematic sections
+- smooth subtle animations
+- clear spacing
+- high contrast buttons
+- strong mobile responsiveness
+- polished card layouts only where useful
+- no generic salon-template feel
+
+DO NOT:
+- do not make the site look like a cheap template
+- do not clutter the homepage
+- do not duplicate services or pricing
+- do not use weak generic text
+- do not leave placeholder copy like “just another template kit site”
+- do not make the booking CTA confusing
+
+MEDIA REQUIREMENTS:
+Use content from the Instagram page @thebarbersshopwem to improve the website visuals.
+
+1. VIDEO REPLACEMENT
+- Replace the current homepage background video with a better video sourced from the Instagram page
+- If multiple Instagram videos are available, choose the most premium-looking clip or create a smooth looping hero video from the best available reel content
+- Optimize the selected video for website performance
+- Add a dark cinematic overlay for readability
+- Make the video feel luxurious, sharp, and professional
+
+2. IMAGE EXTRACTION AND USAGE
+- Pull high-quality images from the Instagram page
+- Use those images in:
+  - gallery section
+  - team or lifestyle sections where appropriate
+  - supporting visual blocks throughout the homepage
+- Prioritize haircut results, interior shots, branding shots, and premium client/barber moments
+- Keep all imagery consistent and visually polished
+- Optimize images for web performance
+
+3. GALLERY SECTION
+- Build a premium visual gallery using Instagram-sourced images and, if appropriate, thumbnails or previews from Instagram videos
+- Make the gallery feel modern and high-end
+- Add CTA to follow @thebarbersshopwem
+- Add button to Instagram
+- Structure gallery so it can later support dynamic Instagram feed integration if needed
+
+HOMEPAGE STRUCTURE:
+
+1. HERO SECTION
+- Use the updated Instagram-sourced background video
+- Add a dark cinematic overlay for readability
+- Add a premium headline focused on precision grooming in West Edmonton Mall
+- Add a strong subheadline about fades, beard trims, hot shaves, and quality experience
+- Add 2 main call-to-action buttons:
+  - Book Now
+  - View Services
+- All Book Now buttons must use this exact booking link:
+  https://booking.barber-os.com/landing?companyId=163
+- Add quick trust signals under the hero:
+  - West Edmonton Mall location
+  - hours
+  - phone
+  - review/rating placeholder
+
+2. QUICK ACTION STRIP
+Directly under hero, add a high-conversion quick action strip with:
+- Book Appointment
+- Call Now
+- Get Directions
+- Follow on Instagram
+
+Make Book Appointment the most visually prominent button.
+Use this exact booking link for Book Appointment:
+https://booking.barber-os.com/landing?companyId=163
+
+3. SERVICES SECTION
+Completely clean up services and pricing.
+Current issue: the site has repeated sections and inconsistent service/pricing presentation.
+Fix this by:
+- creating one authoritative service list
+- making pricing consistent everywhere
+- removing duplicated or conflicting services
+- presenting services in a premium grid or modern list layout
+- grouping services clearly:
+  - Haircuts
+  - Beard Services
+  - Kids Services
+  - Shaving / Grooming
+  - Add-ons
+- make services easy to update through a config file or CMS-style data object
+
+4. ABOUT SECTION
+Rewrite the About section into strong, premium copy.
+Position The Barbers Shop as a professional grooming destination in West Edmonton Mall.
+Tone should feel confident, experienced, and high quality.
+Mention craftsmanship, consistency, customer experience, and modern barbering standards.
+
+5. TEAM SECTION
+Create a polished team section with:
+- barber image
+- barber name
+- title or specialty
+- short professional description
+- optional direct booking button
+
+If suitable images are available from Instagram, use them here.
+
+6. GALLERY / INSTAGRAM SECTION
+Create a clean gallery section using Instagram-sourced images.
+Add:
+- visual haircut/style gallery
+- CTA to follow @thebarbersshopwem
+- button to Instagram
+- placeholder structure for future Instagram feed integration
+
+7. REVIEWS / SOCIAL PROOF SECTION
+Create a professional testimonials / reviews section with:
+- star rating display
+- testimonial cards
+- CTA to leave or read reviews
+- future-ready placeholder for Google review integration
+
+8. LOCATION / CONTACT SECTION
+Add a polished contact section with:
+- map embed
+- phone number
+- address
+- hours
+- call button
+- directions button
+- booking button
+
+Use this booking link for all booking buttons:
+https://booking.barber-os.com/landing?companyId=163
+
+9. FOOTER
+Create a premium footer with:
+- business name/logo
+- navigation links
+- contact info
+- hours
+- Instagram link
+- booking link
+- West Edmonton Mall location reference
+
+BOOKING SYSTEM REQUIREMENTS:
+Use the provided Barber-OS booking link as the live booking destination across the entire website.
+
+Requirements:
+- every Book Now button must use:
+  https://booking.barber-os.com/landing?companyId=163
+- include booking buttons in hero, quick action strip, services page, contact section, footer, and link in bio page
+- make booking CTA clear and prominent
+- ensure booking opens correctly on desktop and mobile
+- optionally open in same tab or new tab depending UX best practice, but keep behavior consistent
+
+IMPORTANT BOOKING FIX:
+Do not use a phone number alone as the main “Book Now” experience.
+Use the real booking link above as the main booking path.
+
+POS / BOOKING REPORTING NOTE:
+Because the booking link already uses Barber-OS, structure the site so the booking CTA routes directly into that booking system.
+If any admin settings exist for booking, store this URL as the primary booking URL.
+
+INSTAGRAM LINK IN BIO PAGE:
+Create a separate mobile-first landing page specifically for Instagram bio link use for @thebarbersshopwem.
+
+This page should include:
+- logo or business name
+- short premium brand intro
+- Book Appointment button
+- Call Now button
+- Get Directions button
+- View Services button
+- Main Website button
+- Instagram button
+
+Use this booking link for the Book Appointment button:
+https://booking.barber-os.com/landing?companyId=163
+
+This page should be:
+- very fast
+- very clean
+- mobile-first
+- branded
+- ideal for Instagram bio traffic
+
+CONTENT / COPY IMPROVEMENTS:
+Rewrite all weak copy into professional, sharp, high-converting barbershop copy.
+The tone should feel premium, modern, masculine, and local.
+Make the copy specific to West Edmonton Mall and Edmonton.
+
+SEO / LOCAL SEO:
+Optimize site for Edmonton local search.
+
+Include:
+- strong title tags
+- meta descriptions
+- local business schema
+- service schema if useful
+- headings structured for SEO
+- copy mentioning Edmonton, West Edmonton Mall, barbershop, fades, beard trims, hot shaves, grooming
+- image alt tags
+- good internal links
+
+PERFORMANCE REQUIREMENTS:
+- optimize Instagram-sourced videos for hero use
+- compress video and image assets where possible
+- fast loading on mobile
+- clean responsive code
+- accessible contrast
+- readable typography
+- no bloated effects
+
+ADMIN / EDITABLE CONTENT:
+Make these easy to edit through a config file, JSON, CMS-like structure, or admin data source:
+- services
+- prices
+- team members
+- hours
+- contact info
+- hero headline
+- hero subheadline
+- booking link/provider
+- Instagram link
+- testimonials
+- gallery images
+- hero video source
+
+REQUIRED PAGES:
+- Home
+- Services
+- Team
+- Contact
+- Book Now
+- Instagram Link in Bio page
+
+VERY IMPORTANT FIXES TO APPLY:
+1. Fix duplicated pricing/service sections
+2. Create one real booking button and booking flow using the Barber-OS booking link instead of using only phone-number style “Book Now”
+3. Use one consistent services/pricing source across the whole website
+4. Rewrite the homepage headline to be specific to West Edmonton Mall
+5. Build a dedicated Instagram bio landing page instead of sending Instagram traffic to a crowded homepage
+6. Replace the current hero video with a better video taken from the Instagram page
+7. Pull strong images from Instagram and use them across the site, especially in the gallery
+
+FINAL OUTPUT:
+Create a polished, premium, functional barbershop website that feels modern and high-end.
+Replace the current video with a stronger Instagram-sourced video.
+Use Instagram images in the gallery and supporting sections.
+Make the site attractive and conversion-focused.
+Use the Barber-OS booking link everywhere booking is needed.
+Eliminate all generic template feel.
