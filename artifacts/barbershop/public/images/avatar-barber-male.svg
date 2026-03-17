@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <rect width="400" height="500" fill="#1a1212"/>
+  <!-- Body/shoulders -->
+  <ellipse cx="200" cy="420" rx="130" ry="100" fill="#2a1f1f"/>
+  <!-- Neck -->
+  <rect x="178" y="295" width="44" height="55" rx="10" fill="#c8a882"/>
+  <!-- Head -->
+  <ellipse cx="200" cy="260" rx="80" ry="90" fill="#c8a882"/>
+  <!-- Hair -->
+  <ellipse cx="200" cy="185" rx="80" ry="45" fill="#2a1f1f"/>
+  <rect x="120" y="185" width="20" height="50" rx="10" fill="#2a1f1f"/>
+  <rect x="260" y="185" width="20" height="50" rx="10" fill="#2a1f1f"/>
+  <!-- Beard -->
+  <ellipse cx="200" cy="310" rx="55" ry="30" fill="#3a2a2a"/>
+  <!-- Eyes -->
+  <ellipse cx="172" cy="255" rx="10" ry="11" fill="#fff"/>
+  <ellipse cx="228" cy="255" rx="10" ry="11" fill="#fff"/>
+  <ellipse cx="174" cy="257" rx="6" ry="7" fill="#2a1f1f"/>
+  <ellipse cx="230" cy="257" rx="6" ry="7" fill="#2a1f1f"/>
+  <!-- Eyebrows -->
+  <path d="M160 240 Q172 233 184 240" stroke="#3a2a2a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M216 240 Q228 233 240 240" stroke="#3a2a2a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Shirt collar + red tie accent -->
+  <path d="M150 370 L200 340 L250 370 L240 420 L160 420 Z" fill="#1a1212"/>
+  <path d="M190 350 L200 340 L210 350 L205 410 L195 410 Z" fill="#ED1B24"/>
+  <!-- Scissors in hand hint -->
+  <line x1="290" y1="380" x2="320" y2="350" stroke="#ED1B24" stroke-width="3" stroke-linecap="round"/>
+  <line x1="295" y1="350" x2="315" y2="380" stroke="#ED1B24" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="305" cy="365" r="8" fill="none" stroke="#ED1B24" stroke-width="2"/>
+</svg>
