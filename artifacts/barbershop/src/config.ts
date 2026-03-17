@@ -78,12 +78,12 @@ export const SERVICES = {
 
 export const TEAM = [
   { name: "El-Khal", role: "Owner & Master Barber", specialty: "The Craft Behind It All", image: "shop-2.jpg" },
-  { name: "Kareem", role: "Master Barber", specialty: "Fades & Precision Cuts", image: "shop-9.jpg" },
-  { name: "Kareem", role: "Master Barber", specialty: "Classic Cuts & Styling", image: "shop-1.jpg" },
+  { name: "Kareem", role: "Master Barber", specialty: "Fades & Precision Cuts", image: "shop-1.jpg" },
   { name: "Kareem Bahah", role: "Master Barber", specialty: "Beard Sculpting", image: "shop-3.jpg" },
-  { name: "Ash Tobal", role: "Senior Barber", specialty: "Skin Fades & Design", image: "shop-4.jpg" },
-  { name: "Mustafa", role: "Senior Barber", specialty: "Color & Treatments", image: "shop-6.jpg" },
-  { name: "Asala Fahed", role: "Barber", specialty: "Styling & Treatments", image: "shop-5.jpg" },
+  { name: "Ash Tobal", role: "Master Barber", specialty: "Skin Fades & Design", image: "shop-4.jpg" },
+  { name: "Mustafa", role: "Master Barber", specialty: "Color & Treatments", image: "shop-6.jpg" },
+  { name: "Ramy Farhat", role: "Master Barber/Stylist", specialty: "Cuts & Styling", image: "shop-7.jpg" },
+  { name: "Asala Fahed", role: "Master Barber/Stylist", specialty: "Styling & Treatments", image: "shop-5.jpg" },
 ];
 
 export const TESTIMONIALS = [

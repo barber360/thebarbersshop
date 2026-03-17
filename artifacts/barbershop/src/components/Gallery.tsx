@@ -30,6 +30,16 @@ const videos = [
   { src: "videos/shop-video-6.mp4" },
   { src: "videos/shop-video-7.mp4" },
   { src: "videos/shop-video-8.mp4" },
+  { src: "videos/shop-video-9.mp4" },
+  { src: "videos/shop-video-10.mp4" },
+  { src: "videos/shop-video-11.mp4" },
+  { src: "videos/shop-video-12.mp4" },
+  { src: "videos/shop-video-13.mp4" },
+  { src: "videos/shop-video-14.mp4" },
+  { src: "videos/shop-video-15.mp4" },
+  { src: "videos/shop-video-16.mp4" },
+  { src: "videos/shop-video-17.mp4" },
+  { src: "videos/shop-video-18.mp4" },
 ];
 
 export function Gallery() {
