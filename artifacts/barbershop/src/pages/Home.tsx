@@ -1,5 +1,6 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
+import { FirstVisitPopup } from "@/components/FirstVisitPopup";
 import { QuickActions } from "@/components/QuickActions";
 import { Services } from "@/components/Services";
 import { About } from "@/components/About";
@@ -15,6 +16,7 @@ import { Footer } from "@/components/Footer";
 export default function Home() {
   return (
     <main className="bg-background min-h-screen">
+      <FirstVisitPopup />
       <Navbar />
       <Hero />
       <QuickActions />
