@@ -40,9 +40,15 @@ export function Hero() {
             Master Craftsmanship.
           </h1>
 
-          <p className="text-lg md:text-xl text-gray-300 mb-10 max-w-lg leading-relaxed font-light font-sans">
-            Edmonton's Premier Barbershop — fades, beard trims, hot shaves, and classic cuts done right.
+          <p className="text-lg md:text-xl text-gray-300 mb-6 max-w-lg leading-relaxed font-light font-sans">
+            Edmonton's Premier Barbershop & Salon — expert fades, beard trims, hot shaves, classic cuts, and women's haircuts & color. Everyone welcome.
           </p>
+
+          <div className="mb-10">
+            <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-primary/10 border border-primary/40 text-primary text-sm font-bold tracking-wider uppercase">
+              ✂ Walk-Ins Welcome — Book Online to Guarantee Your Spot
+            </span>
+          </div>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <a

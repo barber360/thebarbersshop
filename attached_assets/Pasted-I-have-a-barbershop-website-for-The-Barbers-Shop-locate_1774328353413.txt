@@ -1,0 +1,51 @@
+I have a barbershop website for The Barbers Shop located in West Edmonton Mall, Edmonton, AB. Please make the following improvements to my site:
+SEO Fixes:
+
+Add a canonical tag to the <head>: <link rel="canonical" href="https://thebarbersshop.ca/">
+Add Twitter/X Card meta tags to the <head> (twitter:card, twitter:title, twitter:description, twitter:image)
+Fix the Open Graph image tag to use the full absolute URL instead of a relative path (e.g. https://thebarbersshop.ca/images/hero-bg.png)
+Add loading="lazy" to all images that appear below the fold (everything below the hero section)
+Add a FAQ section above the footer with the following questions and answers styled to match the existing dark theme:
+
+"Do you accept walk-ins?" — Yes, walk-ins are welcome, though booking online guarantees your spot.
+"How much does a fade cost?" — Fades start at $32. Skin fades are $38. See our full services list above.
+"Where exactly are you in West Edmonton Mall?" — We're located at Unit 1064, 8882 170 St NW, Edmonton, AB T5T 4J2.
+"What are your hours?" — Mon–Sat 10AM–9PM, Sunday 11AM–6PM.
+"How do I book an appointment?" — You can book online at our booking link or call us at (780) 760-8060.
+"Do you offer services for women?" — Absolutely! We offer women's haircuts, styling, and full color services. All are welcome at The Barbers Shop.
+Add FAQ Schema markup (application/ld+json) for all these questions so Google can display them as rich results.
+
+
+
+Women's Services — Content & SEO:
+6. Update the page title tag and meta description to reflect that the shop serves all genders. For example: The Barbers Shop | West Edmonton Mall | Haircuts, Fades & Color for Men & Women and update the meta description to include "haircuts and color services for women" alongside the existing men's services copy.
+7. In the Services section, add a new service category tab called "Women's Services" alongside the existing tabs (Haircuts, Beard & Shaving, etc.) with the following service cards styled to match the existing dark theme:
+
+Women's Haircut — Starting at $45 — Precision cut and style tailored to your look
+Women's Blowout & Style — Starting at $40 — Blowout and styling for any occasion
+Women's Color (Single Process) — Starting at $80 — Full single-process color treatment
+Highlights — Starting at $100 — Partial or full highlights customized to your hair
+Balayage — Starting at $130 — Hand-painted color for a natural, sun-kissed finish
+Toner / Gloss — Starting at $40 — Refresh and tone your existing color
+Each card should have a "Book This Service" button linking to the existing booking URL.
+
+
+Update the hero tagline/subheading from "Edmonton's Premier Barbershop — fades, beard trims, hot shaves, and classic cuts done right." to "Edmonton's Premier Barbershop & Salon — expert fades, beard trims, hot shaves, classic cuts, and women's haircuts & color. Everyone welcome."
+In the about/crafted section body copy, add a sentence that reads: "We proudly serve clients of all genders — from precision fades for men to women's cuts, color, and styling — all delivered with the same signature craftsmanship."
+Update the Schema.org structured data to change the @type from "Barbershop" to ["Barbershop", "HairSalon"] so Google recognizes the shop serves women as well, and add "women's haircut", "hair color", and "balayage" to any existing service keywords.
+
+Content & Conversion Improvements:
+11. Add a Testimonials section between the Gallery and the "Loved by Our Clients" section. Include 3 placeholder review cards with 5-star ratings, a fake client first name, and placeholder review text (e.g. "Best fade I've ever had. El-Khal is an artist." / "Got my balayage done here and I'm obsessed — will definitely be back!" / "Great atmosphere, amazing team. My whole family comes here now."). Style the cards to match the dark red-and-black theme of the site.
+12. In the Team section, replace the generic male/female avatar SVGs for Ray Jihad, Ash Tobal, Ramy Farhat, and Asala Fahed with a styled placeholder card that says "Photo Coming Soon" in a clean way that matches the dark theme — rather than showing a generic icon.
+13. Add a walk-in badge or banner near the top of the hero section (below the tagline) that says: "✂ Walk-Ins Welcome — Book Online to Guarantee Your Spot" styled as a subtle pill/badge in red and white.
+14. In the footer's social links area, add a TikTok icon/link placeholder (href="#") alongside the existing Instagram link, using a TikTok SVG icon styled to match.
+15. Add Edmonton neighbourhood keywords naturally into the existing homepage body copy where appropriate — include references to "West Edmonton", "Summerside", "Windermere", and "Edmonton's west end" in the about/crafted section paragraph.
+Blog Teaser Section:
+16. Add a simple "From the Blog" section after the FAQ, with 3 placeholder blog post cards. Each card should have a placeholder image area (dark grey box), a post title, a short excerpt, and a "Read More" link (href="#"). Use these titles:
+- "Top 5 Fade Styles for 2026"
+- "How to Maintain Your Beard Between Visits"
+- "Women's Hair Color Trends We're Loving in Edmonton This Year"
+Style the cards in the existing dark red-and-black theme.
+Keep all existing functionality, styling, and booking links intact. Do not change any existing colors, fonts, or layout structure — only add to it.
+
+The main additions are the Women's Services tab with pricing, the updated hero copy, schema changes, the new FAQ entry, and swapping the third blog post to a women's color topic. Good luck with it — let me know how it turns out or if you'd like anything else tweaked!

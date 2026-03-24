@@ -1,8 +1,8 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { SERVICES, BOOKING_URL } from "@/config";
+import { SERVICES, WOMENS_SERVICES, BOOKING_URL } from "@/config";
 
-type Category = keyof typeof SERVICES;
+type Category = keyof typeof SERVICES | "womens";
 
 export function Services() {
   const [activeTab, setActiveTab] = useState<Category>("haircuts");
@@ -14,7 +14,10 @@ export function Services() {
     { key: "kidsAndSeniors", label: "Kids & Seniors" },
     { key: "color", label: "Color" },
     { key: "facialAndWaxing", label: "Facial & Waxing" },
+    { key: "womens", label: "Women's Services" },
   ];
+
+  const activeServices = activeTab === "womens" ? WOMENS_SERVICES : SERVICES[activeTab as keyof typeof SERVICES];
 
   return (
     <section id="services" className="py-24 bg-background relative">
@@ -31,7 +34,7 @@ export function Services() {
             </h2>
             <div className="h-1 w-24 bg-muted-foreground mx-auto mb-6"></div>
             <p className="text-muted-foreground max-w-2xl mx-auto font-light text-lg">
-              Premium grooming services delivered with precision and master craftsmanship.
+              Premium grooming services for everyone — delivered with precision and master craftsmanship.
             </p>
           </motion.div>
         </div>
@@ -64,7 +67,7 @@ export function Services() {
               transition={{ duration: 0.3 }}
               className="grid gap-6 md:grid-cols-2"
             >
-              {SERVICES[activeTab].map((service, index) => (
+              {activeServices.map((service, index) => (
                 <motion.div
                   key={service.name}
                   initial={{ opacity: 0, y: 20 }}

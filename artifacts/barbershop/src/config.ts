@@ -76,6 +76,15 @@ export const SERVICES = {
   ],
 };
 
+export const WOMENS_SERVICES = [
+  { name: "Women's Haircut", price: "Starting at $45", desc: "Precision cut and style tailored to your look" },
+  { name: "Women's Blowout & Style", price: "Starting at $40", desc: "Blowout and styling for any occasion" },
+  { name: "Women's Color (Single Process)", price: "Starting at $80", desc: "Full single-process color treatment" },
+  { name: "Highlights", price: "Starting at $100", desc: "Partial or full highlights customized to your hair" },
+  { name: "Balayage", price: "Starting at $130", desc: "Hand-painted color for a natural, sun-kissed finish" },
+  { name: "Toner / Gloss", price: "Starting at $40", desc: "Refresh and tone your existing color" },
+];
+
 export const TEAM = [
   { name: "El-Khal", role: "Owner & Master Barber", specialty: "The Craft Behind It All", image: "elkhal.jpg", objectPosition: "left center" },
   { name: "Kareem", role: "Master Barber", specialty: "Fades & Precision Cuts", image: "shop-1.jpg" },
