@@ -18,6 +18,7 @@ export function About() {
                 src={`${import.meta.env.BASE_URL}images/about-tools.png`} 
                 alt="Premium Barber Tools" 
                 className="relative z-10 w-full h-[600px] object-cover filter contrast-125 saturate-110"
+                loading="lazy"
               />
             </div>
           </motion.div>
@@ -34,10 +35,13 @@ export function About() {
             <div className="h-1 w-24 bg-muted-foreground mb-8"></div>
             
             <p className="text-gray-300 mb-6 font-light leading-relaxed text-lg">
-              Located conveniently in West Edmonton Mall, The Barbers Shop has been the premier destination for men's grooming. We don't just cut hair; we master the craft of traditional barbering and modern styling to give you unmatched confidence.
+              Located conveniently in West Edmonton Mall, The Barbers Shop has been the premier destination for grooming across West Edmonton, Summerside, Windermere, and Edmonton's west end. We don't just cut hair; we master the craft of traditional barbering and modern styling to give you unmatched confidence.
+            </p>
+            <p className="text-gray-300 mb-6 font-light leading-relaxed text-lg">
+              Consistency, precision, and a premium customer experience are at the core of everything we do. Whether you need a flawless skin fade, a razor-sharp beard lineup, or a relaxing hot towel shave, our master barbers deliver excellence every single time.
             </p>
             <p className="text-gray-300 mb-10 font-light leading-relaxed text-lg">
-              Consistency, precision, and a premium customer experience are at the core of everything we do. Whether you need a flawless skin fade, a razor-sharp beard lineup, or a relaxing hot towel shave, our master barbers deliver excellence every single time.
+              We proudly serve clients of all genders — from precision fades for men to women's cuts, color, and styling — all delivered with the same signature craftsmanship.
             </p>
             
             <div className="grid grid-cols-2 gap-6 py-8 border-t border-border">

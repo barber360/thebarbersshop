@@ -3,23 +3,31 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>The Barbers Shop | West Edmonton Mall Barbershop | Fades, Beard Trims & Hot Shaves</title>
-    <meta name="description" content="Edmonton's premier barbershop in West Edmonton Mall. Expert fades, beard trims, hot shaves & classic cuts. Book online today.">
+    <title>The Barbers Shop | West Edmonton Mall | Haircuts, Fades & Color for Men & Women</title>
+    <meta name="description" content="Edmonton's premier barbershop & salon in West Edmonton Mall. Expert fades, beard trims, hot shaves, classic cuts, and haircuts & color services for women. Book online today.">
+    <link rel="canonical" href="https://thebarbersshop.ca/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    
+
     <!-- Open Graph tags -->
-    <meta property="og:title" content="The Barbers Shop | West Edmonton Mall" />
-    <meta property="og:description" content="Edmonton's premier barbershop in West Edmonton Mall. Expert fades, beard trims, hot shaves & classic cuts." />
+    <meta property="og:title" content="The Barbers Shop | West Edmonton Mall | Haircuts, Fades & Color for Men & Women" />
+    <meta property="og:description" content="Edmonton's premier barbershop & salon in West Edmonton Mall. Expert fades, beard trims, hot shaves, and women's haircuts & color. Everyone welcome." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/images/hero-bg.png" />
+    <meta property="og:url" content="https://thebarbersshop.ca/" />
+    <meta property="og:image" content="https://thebarbersshop.ca/images/shop-1.jpg" />
+
+    <!-- Twitter Card tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Barbers Shop | West Edmonton Mall" />
+    <meta name="twitter:description" content="Edmonton's premier barbershop & salon. Fades, beard trims, hot shaves, women's haircuts & color. West Edmonton Mall." />
+    <meta name="twitter:image" content="https://thebarbersshop.ca/images/shop-1.jpg" />
 
     <!-- Schema.org for Local Business -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Barbershop",
+      "@type": ["Barbershop", "HairSalon"],
       "name": "The Barbers Shop",
-      "image": "https://thebarbersshop.ca/wp-content/uploads/2022/04/The-Barber-Shop-Web-Slider-Video.mp4",
+      "image": "https://thebarbersshop.ca/images/shop-1.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "8882 170 St NW Unit 1064",
@@ -30,6 +38,8 @@
       },
       "telephone": "+17807608060",
       "url": "https://thebarbersshop.ca/",
+      "hasMap": "https://maps.google.com/?q=The+Barbers+Shop+West+Edmonton+Mall",
+      "keywords": "barbershop, fades, skin fade, beard trim, hot shave, women's haircut, hair color, balayage, highlights, Edmonton, West Edmonton Mall",
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
@@ -40,8 +50,66 @@
         {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": ["Sunday"],
-          "opens": "10:00",
+          "opens": "11:00",
           "closes": "18:00"
+        }
+      ]
+    }
+    </script>
+
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you accept walk-ins?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, walk-ins are welcome, though booking online guarantees your spot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a fade cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fades start at $32. Skin fades are $38. See our full services list above."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where exactly are you in West Edmonton Mall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We're located at Unit 1064, 8882 170 St NW, Edmonton, AB T5T 4J2."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are your hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mon–Sat 10AM–9PM, Sunday 11AM–6PM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book an appointment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can book online at our booking link or call us at (780) 760-8060."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer services for women?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely! We offer women's haircuts, styling, and full color services. All are welcome at The Barbers Shop."
+          }
         }
       ]
     }
