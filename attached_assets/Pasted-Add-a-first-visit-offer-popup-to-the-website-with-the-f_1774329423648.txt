@@ -1,0 +1,57 @@
+Add a first-visit offer popup to the website with the following specifications:
+Design & Timing:
+
+Trigger the popup after 10 seconds on page load, OR on exit-intent (when the user moves their mouse toward the top of the browser to close/leave)
+Only show it once per visitor using localStorage — if they've already seen it or closed it, don't show it again
+Style it to match the site's dark red-and-black theme — dark background (#1a1a1a), red accents (#e63232 or the site's existing red), white text, and the site's existing font
+Include the shop logo at the top of the popup
+Add a close (×) button in the top right corner
+Make it mobile-responsive — should display cleanly on phones
+
+Popup Content:
+
+Headline: "Welcome to The Barbers Shop"
+Subheading: "New Client? Here's a Little Gift."
+Body text: "Get $10 OFF your first visit — just enter your details below and we'll send your promo code straight to your phone."
+Two input fields:
+
+Email address (required, with validation)
+Phone number (required, with validation)
+
+
+Submit button that says: "Claim My $10 Off" — styled in red with white text
+Small disclaimer text below the button: "One-time offer for new clients only. Valid on any service."
+After successful submission, replace the form with a confirmation message: "You're all set! Your $10 off code is: WELCOME10 — Show this at your appointment. See you soon! ✂"
+
+Email Notification:
+
+On form submission, send an email notification to thebarbersshop2019@gmail.com with:
+
+Subject line: New Lead — $10 Off Popup Claim
+Body: the client's submitted name (if captured), email address, and phone number, plus the timestamp of submission
+Use EmailJS (free tier) or Formspree to handle the email sending without a backend server — set up whichever is simpler to configure
+Include clear comments in the code explaining where to insert the EmailJS/Formspree API key or service ID
+
+
+
+WhatsApp Notification:
+
+On form submission, also trigger a WhatsApp notification to +17807608060 using the CallMeBot WhatsApp API (free, no backend needed)
+The WhatsApp message should read: New Lead! Name: [name if captured] | Email: [email] | Phone: [phone] | Claimed: $10 Off First Visit Promo
+Include a comment in the code with the exact steps to activate CallMeBot for the number (the owner needs to send a one-time activation message to CallMeBot first before it works)
+If CallMeBot is unavailable, include a fallback using the UltraMsg or Twilio WhatsApp API as an alternative, with comments explaining setup
+
+Data Handling:
+
+Store each submission in the browser's localStorage as a backup log (array of submissions with timestamp)
+Do NOT store or transmit any data beyond what is described above
+Add a honeypot hidden field to reduce spam bot submissions
+
+Important notes:
+
+Do not use any paid third-party services — use free tiers only (EmailJS free tier, Formspree free tier, CallMeBot free API)
+Include clear code comments wherever an API key, service ID, or account setup step is needed so the site owner knows exactly what to configure
+Keep all existing site functionality and styling completely intact
+
+
+One heads-up: For the WhatsApp notification to work, you (or whoever manages the phone number +17807608060) will need to send a one-time activation message to CallMeBot before it goes live — the code comments will walk you through it step by step. It's quick and free. Let me know if you want me to add anything else to this or combine it with the previous full site prompt into one master prompt!
