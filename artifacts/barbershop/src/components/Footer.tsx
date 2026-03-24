@@ -67,7 +67,7 @@ export function Footer() {
                   <Instagram className="w-6 h-6" />
                   <span className="text-sm uppercase tracking-widest font-bold">Instagram</span>
                 </a>
-                <a href="https://www.tiktok.com/@thebarbersshopwem" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+                <a href="https://www.tiktok.com/@barbersshopwem" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
                   <TikTokIcon />
                   <span className="text-sm uppercase tracking-widest font-bold">TikTok</span>
                 </a>
